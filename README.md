@@ -1,0 +1,2 @@
+# Javaclastest
+Rework of classtest 
